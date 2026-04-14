@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Build & Run Active Go & Python File",
+			"command": "if [[ \"${file}\" == *.go ]]; then go run \"${file}\"; elif [[ \"${file}\" == *.py ]]; then python3 \"${file}\"; else echo 'Unsupported file type'; fi",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"echo": false,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared",
+				"showReuseMessage": true,
+				"clear": true
+			},
+			"problemMatcher": []
+		}
+	]
+}
